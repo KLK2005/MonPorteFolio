@@ -183,7 +183,6 @@ const translations: Record<Language, Record<string, string>> = {
     // Pricing
     'pricing.title': 'Tarifs & Formules',
     'pricing.subtitle': 'Prix de lancement exceptionnels • Économisez jusqu\'à 180 000 FCFA',
-    'pricing.offer': 'Offre de lancement · 10 places · jusqu’au 30 novembre 2026',
     'pricing.save': 'Vous économisez',
     'pricing.today': 'Prix aujourd\'hui',
     'pricing.instead': 'Au lieu de',
@@ -444,7 +443,6 @@ const translations: Record<Language, Record<string, string>> = {
     // Pricing
     'pricing.title': 'Pricing & Packages',
     'pricing.subtitle': 'Exceptional launch prices • Save up to 180,000 FCFA',
-    'pricing.offer': '⚡ LAUNCH OFFER - 10 Spots Remaining • Expires Nov 30, 2026',
     'pricing.save': 'You save',
     'pricing.today': 'Price today',
     'pricing.instead': 'Instead of',

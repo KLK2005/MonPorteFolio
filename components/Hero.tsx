@@ -3,6 +3,7 @@
 import { ArrowRight, ArrowUpRight } from 'lucide-react'
 import Image from 'next/image'
 import { useLanguage } from '@/contexts/LanguageContext'
+import HeroScene from './HeroScene'
 
 const Hero = () => {
   const { t } = useLanguage()
@@ -16,6 +17,7 @@ const Hero = () => {
     >
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(196,163,90,0.18),transparent_45%),radial-gradient(ellipse_at_bottom_left,rgba(27,44,68,0.9),transparent_50%)]" />
       <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.035)_1px,transparent_1px)] bg-[size:72px_72px] [mask-image:radial-gradient(ellipse_70%_60%_at_50%_40%,black,transparent)]" />
+      <HeroScene />
 
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10 py-28">
         <div className="max-w-7xl mx-auto">

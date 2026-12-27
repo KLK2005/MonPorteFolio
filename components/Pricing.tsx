@@ -92,15 +92,6 @@ const Pricing = () => {
     <section id="tarifs" className="py-20 md:py-28 bg-cream dark:bg-ink">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          {/* Bandeau Offre Limitée */}
-          <div className="mb-8 inline-block">
-            <div className="bg-ink text-gold-light px-6 py-3 rounded-full border border-gold/40">
-              <p className="text-sm md:text-base font-medium tracking-wide">
-                {t('pricing.offer')}
-              </p>
-            </div>
-          </div>
-
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-ink dark:text-white mb-4">
             {t('pricing.title')}
           </h2>
